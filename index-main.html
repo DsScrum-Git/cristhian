@@ -5,21 +5,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>main-git</main></title>
 </head>
-<body>
-    <h1>apuntes de git</h1>
+<body>  
+    <h1>Apuntes de Git</h1>
 
+    <h2>Inicializar repositorio</h2>
+    <p><code>git init</code></p>
 
-    <p>Comandos básicos:</p>
+    <h2>Agregar archivos</h2>
+    <p><code>git add .</code></p>
 
+    <h2>Guardar cambios</h2>
+    <p><code>git commit -m "mensaje"</code></p>
+
+    <h2>Ver estado</h2>
+    <p><code>git status</code></p>
+
+    <h2>Subir a GitHub</h2>
+    <p><code>git push</code></p>
+
+    <h2>Descargar repositorio</h2>
+    <p><code>git clone URL</code></p>
+
+    <hr>
+
+    <h2>Flujo básico</h2>
+    <p>
+        <code>git add .</code> →
+        <code>git commit -m "mensaje"</code> →
+        <code>git push</code>
+    </p>
+
+    <hr>
+
+    <h2>Ejemplo completo</h2>
+    <ol>
+        <li><code>git init</code></li>
+        <li><code>git add .</code></li>
+        <li><code>git commit -m "primer commit"</code></li>
+        <li><code>git branch -M main</code></li>
+        <li><code>git remote add origin URL</code></li>
+        <li><code>git push -u origin main</code></li>
+    </ol>
+
+    <hr>
+
+    <h2>Notas</h2>
     <ul>
-        <li>git init</li>
-        <li>git add .</li>
-        <li>git commit -m "mensaje"</li>
-        <li>git push</li>
+        <li>Siempre usa mensajes claros en commit</li>
+        <li>Revisa el estado con <code>git status</code></li>
+        <li>No olvides hacer <code>git add</code> antes de commit</li>
     </ul>
-
-    
-    
 
 </body>
 </html>
